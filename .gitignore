@@ -1,0 +1,17 @@
+# secrets - never commit these
+.env
+.streamlit/secrets.toml
+
+# virtual environments and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# data created while the app runs
+history/
+logs/
+
+# editor / OS files
+.vscode/
+.DS_Store
